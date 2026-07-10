@@ -1,0 +1,23 @@
+{
+  "name": "battle-arena-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Battle Arena - AI Strategy Competition. Run battles, tournaments, and manage strategies programmatically.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "battle-arena-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "keywords": ["mcp", "battle-arena", "ai", "strategy", "game", "education"],
+  "license": "MIT"
+}
